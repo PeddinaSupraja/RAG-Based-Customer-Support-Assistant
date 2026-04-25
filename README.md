@@ -27,6 +27,4 @@ Run the Streamlit application:
 streamlit run app/ui/streamlit_app.py
 ```
 
-=======
-# RAG-Based-Customer-Support-Assistant
 
